@@ -1,14 +1,12 @@
 {
-  "name": "AYN Project Operations System",
-  "short_name": "AYN Operations",
-  "description": "Project, payment, delivery, installation and handover operations",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#f2f5f4",
-  "theme_color": "#123c35",
-  "icons": [
-    {"src":"icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
-  ]
+  "name":"AYN Project Operations System",
+  "short_name":"AYN Operations",
+  "description":"Project, payment, delivery, installation and handover",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "orientation":"portrait",
+  "background_color":"#f2f5f4",
+  "theme_color":"#123c35",
+  "icons":[{"src":"icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
 }
