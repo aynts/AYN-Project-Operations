@@ -29,3 +29,10 @@ Deploy to Cloudflare Pages
 5. Deploy. Open the HTTPS URL in Chrome and choose Install app / Add to Home Screen.
 
 Do not replace or overwrite the AYN Quotation & Invoice repository with this project.
+
+
+Version 0.3 branding update:
+- Printable documents now use the AYNQI corporate logo and letterhead.
+- Company details: Aye Yeik Nyo Co., Ltd.; D6-403, 1(A) street, Mingalar Yankin Housing, Patheingyi Township, Mandalay, Myanmar; 09752749102; hello@aynts.onmicrosoft.com.
+- New project, receipt, delivery, installation and handover forms receive date-based AYN document numbers where supported.
+- Selecting a project in related forms can prefill matching customer/site/team/warehouse fields.
